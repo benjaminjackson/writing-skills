@@ -19,7 +19,7 @@ Writing is thinking, and harder than thinking. The reader is your friend; do not
 - **"This" with no noun.** Ambiguous. Demand "this argument," "this number."
 - **Elegant variation.** Three words for one thing, to dodge repetition. Repeat the word — the reader needs to know it's the same thing.
 - **Throat-clearing.** "It is important to note that," "in order to," "the fact that," "it should be noted." Delete.
-- **Hedges and intensifiers.** Very, rather, quite, really, "interesting": cut one only when the sentence makes the same claim without it. A word that changes what the sentence claims is part of the claim, not a hedge: keep it. Which words those are is set by the claim rule tighten applies (step 5 of `draft/skills/tighten/SKILL.md`), and it overrides your note.
+- **Hedges and intensifiers.** Very, rather, quite, really, "interesting": cut one only when the sentence makes the same claim without it. A word that changes what the sentence claims is part of the claim, not a hedge: keep it, as in "nearly all", "roughly a third", "most weeks" or "each of the six". (Note for maintainers: the claim rule in step 5 of `draft/skills/tighten/SKILL.md` defines these words.)
 - **Latinate pomp** where a short Saxon word would do: utilize→use, prior to→before.
 - **Passive voice that hides who did what.**
 - **Vague abstractions:** process, factor, context, framework, aspect. Name the thing.
