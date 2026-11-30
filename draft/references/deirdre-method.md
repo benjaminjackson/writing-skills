@@ -87,7 +87,7 @@ This is the line that keeps meaning intact.
 **Surgical (preserves all meaning):**
 - Cut throat-clearing and "this is / there is" padding.
 - Weak verb → strong; Latinate → Saxon (utilize→use, prior to→before).
-- Kill intensifiers and hedges that add nothing to the claim. A word that sets a claim's scope or strength is not one of them; which words count is set by the claim rule in step 5 of [../skills/tighten/SKILL.md](../skills/tighten/SKILL.md).
+- Kill intensifiers and hedges that add nothing to the claim. A word that states part of the claim is not one of them; which words count is set by the claim rule in step 5 of [../skills/tighten/SKILL.md](../skills/tighten/SKILL.md).
 - Passive → active when the actor is known.
 - Collapse a doublet or elegant variation to one word.
 - Trim a sentence or clause whose idea already lives elsewhere in the piece — a **verbatim or
